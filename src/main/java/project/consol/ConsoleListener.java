@@ -51,13 +51,16 @@ public class ConsoleListener {
 
             } else if (command.equals("ACCOUNT_DEPOSIT")) {
                 this.accountService.accountDepositing(userService.getUserMap());
+
             } else if (command.equals("ACCOUNT_WITHDRAW")) {
-                System.out.println("ACCOUNT WITHDRAW");
+                this.accountService.accountWithdrawing(userService.getUserMap());
+
             } else if (command.equals("ACCOUNT_TRANSFER")) {
-                System.out.println("ACCOUNT_TRANSFER");
+                this.accountService.accountTransfering(userService.getUserMap());
             }else if (command.equals("ACCOUNT_CLOSE")) {
                 System.out.println("ACCOUNT_CLOSE");
             }else if (command.equals("EXIT")) {
+                System.out.println("APPLICATION EXITED.");
                 break;
             } else {
                 System.out.println("Error: INVALID COMMAND\n");
