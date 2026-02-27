@@ -33,7 +33,7 @@ public class ConsoleListener {
 
 
     public void appWorkig() {
-        System.out.println("MiniBank started. Type EXIT to stop.");
+        System.out.print("MiniBank started. Type EXIT to stop.");
         while (true) {
             System.out.print(
                     "Available commands: USER_CREATE, SHOW_ALL_USERS, ACCOUNT_CREATE\n" +
@@ -50,7 +50,7 @@ public class ConsoleListener {
                 this.accountService.createAccount(userService.getUserMap());
 
             } else if (command.equals("ACCOUNT_DEPOSIT")) {
-                System.out.println("ACCOUNT DEPOSIT");
+                this.accountService.accountDepositing(userService.getUserMap());
             } else if (command.equals("ACCOUNT_WITHDRAW")) {
                 System.out.println("ACCOUNT WITHDRAW");
             } else if (command.equals("ACCOUNT_TRANSFER")) {

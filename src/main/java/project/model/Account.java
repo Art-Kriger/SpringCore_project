@@ -1,19 +1,19 @@
 package project.model;
 
 public class Account {
-    private final int id;
+    private final int accountId;
     private final int userId;
     private int moneyAmount;
 
-    public Account(int id, int userId, int moneyAmount) {
-        this.id = id;
+    public Account(int accountId, int userId, int moneyAmount) {
+        this.accountId = accountId;
         this.userId = userId;
         this.moneyAmount = moneyAmount;
     }
 
     // Getters
-    public int getId() {
-        return id;
+    public int getAccountId() {
+        return accountId;
     }
 
     public int getUserId() {
@@ -31,7 +31,7 @@ public class Account {
 
     @Override
     public String toString() {
-        return "Account{accountId=" + id + ", userId=" + userId + ", moneyAmount=" + moneyAmount;
+        return "Account{accountId=" + accountId + ", userId=" + userId + ", moneyAmount=" + moneyAmount;
     }
 
 }
