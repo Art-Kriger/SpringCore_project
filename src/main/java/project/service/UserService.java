@@ -2,7 +2,7 @@ package project.service;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Component;
-import project.сheckers.UserValidator;
+import project.checkers.UserValidator;
 import project.exceptions.DuplicateLoginException;
 import project.exceptions.NoUsersException;
 import project.model.Account;
@@ -28,8 +28,8 @@ public class UserService {
         System.out.print("INTER LOGIN:");
         String login = scanner.nextLine();
         try {
-            if (UserValidator.validateUser(this.userMap, login)) {
-                throw new DuplicateLoginException();
+            if (UserValidator.validateUser(this.userMap, login)) { // Проверка на наличие пользователя
+                throw new DuplicateLoginException(); // Бросаем исключение, что пользователь уже есть
             }
             List<Account> accSpis = new ArrayList<>();
             User user = new User(this.userId, login, accSpis);
@@ -50,9 +50,8 @@ public class UserService {
                 for (User user : userMap.values()) {
                     System.out.println(user);
                 }
-                System.out.println();
             } else {
-                throw new NoUsersException();
+                throw new NoUsersException(); // Бросаем исключение если нет пользователей
             }
         } catch (NoUsersException e) {
             System.out.println(e.getMessage());

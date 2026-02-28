@@ -27,14 +27,17 @@ public class User {
         return accountList;
     }
 
-    public void setAccountList() {}
-
     public void addAccount(Account account) {
         this.accountList.add(account);
     }
 
     @Override
     public String toString() {
-        return "User{" + "id=" + id + ", login=" + login + ", AccountQuantity=" + accountList.getLast() + '}';
+        String string = "User: " + "id=" + id + ", login=" + login + ". Accounts:\n";
+        for (Account account : accountList) {
+            string += account;
+            string += "\n";
+        }
+        return string;
     }
 }

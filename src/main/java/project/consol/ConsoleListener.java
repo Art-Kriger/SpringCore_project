@@ -57,9 +57,11 @@ public class ConsoleListener {
 
             } else if (command.equals("ACCOUNT_TRANSFER")) {
                 this.accountService.accountTransfering(userService.getUserMap());
-            }else if (command.equals("ACCOUNT_CLOSE")) {
-                System.out.println("ACCOUNT_CLOSE");
-            }else if (command.equals("EXIT")) {
+
+            } else if (command.equals("ACCOUNT_CLOSE")) {
+                this.accountService.accountClosing(userService.getUserMap());
+
+            } else if (command.equals("EXIT")) {
                 System.out.println("APPLICATION EXITED.");
                 break;
             } else {

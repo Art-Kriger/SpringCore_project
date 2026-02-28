@@ -31,7 +31,7 @@ public class Account {
 
     @Override
     public String toString() {
-        return "Account{accountId=" + accountId + ", userId=" + userId + ", moneyAmount=" + moneyAmount;
+        return "Account{accountId=" + accountId + ", userId=" + userId + ", moneyAmount=" + moneyAmount + "}";
     }
 
 }
